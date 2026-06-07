@@ -524,8 +524,12 @@ def update_event_overview(
         return "0", "0", "0", "0", blank, blank, []
 
     total_events = int(events["event_id"].nunique())
-    past_events = int((events["event_type"] == "Past").sum())
-    upcoming_events = int((events["event_type"] == "Upcoming").sum())
+
+    event_dates = pd.to_datetime(events["event_date"], errors="coerce")
+    today = pd.Timestamp.now(tz="UTC").normalize().tz_localize(None)
+
+    past_events = int((event_dates < today).sum())
+    upcoming_events = int((event_dates >= today).sum())
     country_count = int(events["country"].dropna().nunique())
 
     by_year = (
