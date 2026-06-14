@@ -1,0 +1,18 @@
+UFC Event Analytics Pipeline - Final Validation Summary
+
+Final verified row counts:
+- dim_events: 117
+- dim_fighters: 134
+- fact_fighter_appearances: 224
+- fighter_stats_enrichment: 79
+
+Validation results:
+- Critical failures: 0
+- Warning-level failures: 1
+- Passed validation checks: 14
+- Fighter-name variants remaining: 0
+- Fighter-position labels preserved: Fighter 1 and Fighter 2
+- Relational integrity validated across events, fighters, appearances, and enrichment tables
+
+Known warning:
+Some upcoming UFC events are still waiting for two officially announced fighters. This is expected because future matchup details may not yet be available from the source.

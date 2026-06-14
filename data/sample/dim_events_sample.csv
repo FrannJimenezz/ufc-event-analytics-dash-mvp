@@ -1,0 +1,26 @@
+event_id,event_name,event_date,event_year,event_month,event_month_name,event_quarter,event_day_of_week,event_type,event_category,country,city,venue,event_location,media_available,record_quality_score,record_quality_status
+672098,UFC 246 McGregor vs Cowboy,2020-01-19,2020,1,January,Q1,Sunday,Past,UFC Numbered Event,United States,,,United States,Yes,0.857,Complete
+672099,UFC Fight Night 166 Blaydes vs dos Santos,2020-01-26,2020,1,January,Q1,Sunday,Past,UFC Fight Night,United States,,,United States,Yes,0.857,Complete
+674464,UFC 247 Jones vs Reyes,2020-02-09,2020,2,February,Q1,Sunday,Past,UFC Numbered Event,United States,,,United States,Yes,0.857,Complete
+674720,UFC Fight Night 167 Anderson vs Błachowicz 2,2020-02-16,2020,2,February,Q1,Sunday,Past,UFC Fight Night,United States,,,United States,Yes,0.857,Complete
+677231,UFC Fight Night 168 Felder vs Hooker,2020-02-23,2020,2,February,Q1,Sunday,Past,UFC Fight Night,New Zealand,,,New Zealand,Yes,0.857,Complete
+677230,UFC Fight Night 169 Benavidez vs Figueiredo,2020-03-01,2020,3,March,Q1,Sunday,Past,UFC Fight Night,United States,,,United States,Yes,0.857,Complete
+677241,UFC 248 Adesanya vs Romero,2020-03-08,2020,3,March,Q1,Sunday,Past,UFC Numbered Event,United States,,,United States,Yes,0.857,Complete
+677252,UFC Fight Night 170 Lee vs Oliveira,2020-03-15,2020,3,March,Q1,Sunday,Past,UFC Fight Night,Brazil,,,Brazil,Yes,0.857,Complete
+679263,UFC 249 Ferguson vs Gaethje,2020-05-10,2020,5,May,Q2,Sunday,Past,UFC Numbered Event,United States,,,United States,Yes,0.857,Complete
+1002280,UFC Fight Night 171 Smith vs Teixeira,2020-05-14,2020,5,May,Q2,Thursday,Past,UFC Fight Night,United States,,,United States,Yes,0.857,Complete
+1002281,UFC on ESPN 8 Overeem vs Harris,2020-05-17,2020,5,May,Q2,Sunday,Past,UFC on ESPN,United States,,,United States,Yes,0.857,Complete
+1001066,UFC on ESPN 9 Woodley vs Burns,2020-05-31,2020,5,May,Q2,Sunday,Past,UFC on ESPN,United States,,,United States,Yes,0.857,Complete
+1001132,UFC 250 Nunes vs Spencer,2020-06-07,2020,6,June,Q2,Sunday,Past,UFC Numbered Event,United States,,,United States,Yes,0.857,Complete
+1001711,UFC Fight Night 172 Eye vs Calvillo,2020-06-14,2020,6,June,Q2,Sunday,Past,UFC Fight Night,United States,,,United States,Yes,0.857,Complete
+1003164,UFC on ESPN 11 Blaydes vs Volkov,2020-06-21,2020,6,June,Q2,Sunday,Past,UFC on ESPN,United States,,UFC Apex,United States,Yes,1.0,Complete
+1102685,UFC on ABC 1 Holloway vs Kattar,2021-01-16,2021,1,January,Q1,Saturday,Past,UFC on ABC,United Arab Emirates,,Etihad Arena,United Arab Emirates,Yes,1.0,Complete
+1102684,UFC on ESPN 20 Chiesa vs Magny,2021-01-20,2021,1,January,Q1,Wednesday,Past,UFC on ESPN,United Arab Emirates,,Etihad Arena,United Arab Emirates,Yes,1.0,Complete
+1083929,UFC 257 Poirier vs McGregor 2,2021-01-24,2021,1,January,Q1,Sunday,Past,UFC Numbered Event,United Arab Emirates,,Etihad Arena,United Arab Emirates,Yes,1.0,Complete
+1091484,UFC Fight Night 184 Overeem vs Volkov,2021-02-07,2021,2,February,Q1,Sunday,Past,UFC Fight Night,United States,,UFC APEX,United States,Yes,1.0,Complete
+1083931,UFC 258 Usman vs Burns,2021-02-14,2021,2,February,Q1,Sunday,Past,UFC Numbered Event,United States,,UFC APEX,United States,Yes,1.0,Complete
+1091485,UFC Fight Night 185 Blaydes vs Lewis,2021-02-21,2021,2,February,Q1,Sunday,Past,UFC Fight Night,United States,,UFC APEX,United States,Yes,1.0,Complete
+1091795,UFC Fight Night 186 Rozenstruik vs Gane,2021-02-27,2021,2,February,Q1,Saturday,Past,UFC Fight Night,United States,,UFC Apex,United States,Yes,1.0,Complete
+1098806,UFC 259 Błachowicz vs Adesanya,2021-03-07,2021,3,March,Q1,Sunday,Past,UFC Numbered Event,United States,,UFC APEX,United States,Yes,1.0,Complete
+1099910,UFC Fight Night 187 Edwards vs Muhammad,2021-03-14,2021,3,March,Q1,Sunday,Past,UFC Fight Night,United States,,UFC APEX,United States,Yes,1.0,Complete
+1102716,UFC on ESPN 21 Brunson vs Holland,2021-03-21,2021,3,March,Q1,Sunday,Past,UFC on ESPN,United States,,UFC APEX,United States,Yes,1.0,Complete

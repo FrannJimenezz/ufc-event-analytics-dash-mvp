@@ -1,0 +1,26 @@
+appearance_id,event_id,fighter,event_name,event_date,event_year,event_type,event_category,country,venue,fighter_position
+1,672098,McGregor,UFC 246 McGregor vs Cowboy,2020-01-19,2020,Past,UFC Numbered Event,United States,,Fighter 1
+2,672098,Cowboy,UFC 246 McGregor vs Cowboy,2020-01-19,2020,Past,UFC Numbered Event,United States,,Fighter 2
+3,672099,Blaydes,UFC Fight Night 166 Blaydes vs dos Santos,2020-01-26,2020,Past,UFC Fight Night,United States,,Fighter 1
+4,672099,dos Santos,UFC Fight Night 166 Blaydes vs dos Santos,2020-01-26,2020,Past,UFC Fight Night,United States,,Fighter 2
+5,674464,Jones,UFC 247 Jones vs Reyes,2020-02-09,2020,Past,UFC Numbered Event,United States,,Fighter 1
+6,674464,Reyes,UFC 247 Jones vs Reyes,2020-02-09,2020,Past,UFC Numbered Event,United States,,Fighter 2
+7,674720,Anderson,UFC Fight Night 167 Anderson vs Błachowicz 2,2020-02-16,2020,Past,UFC Fight Night,United States,,Fighter 1
+8,674720,Błachowicz,UFC Fight Night 167 Anderson vs Błachowicz 2,2020-02-16,2020,Past,UFC Fight Night,United States,,Fighter 2
+9,677230,Benavidez,UFC Fight Night 169 Benavidez vs Figueiredo,2020-03-01,2020,Past,UFC Fight Night,United States,,Fighter 1
+10,677230,Figueiredo,UFC Fight Night 169 Benavidez vs Figueiredo,2020-03-01,2020,Past,UFC Fight Night,United States,,Fighter 2
+11,677231,Felder,UFC Fight Night 168 Felder vs Hooker,2020-02-23,2020,Past,UFC Fight Night,New Zealand,,Fighter 1
+12,677231,Hooker,UFC Fight Night 168 Felder vs Hooker,2020-02-23,2020,Past,UFC Fight Night,New Zealand,,Fighter 2
+13,677241,Adesanya,UFC 248 Adesanya vs Romero,2020-03-08,2020,Past,UFC Numbered Event,United States,,Fighter 1
+14,677241,Romero,UFC 248 Adesanya vs Romero,2020-03-08,2020,Past,UFC Numbered Event,United States,,Fighter 2
+15,677252,Lee,UFC Fight Night 170 Lee vs Oliveira,2020-03-15,2020,Past,UFC Fight Night,Brazil,,Fighter 1
+16,677252,Oliveira,UFC Fight Night 170 Lee vs Oliveira,2020-03-15,2020,Past,UFC Fight Night,Brazil,,Fighter 2
+17,679263,Ferguson,UFC 249 Ferguson vs Gaethje,2020-05-10,2020,Past,UFC Numbered Event,United States,,Fighter 1
+18,679263,Gaethje,UFC 249 Ferguson vs Gaethje,2020-05-10,2020,Past,UFC Numbered Event,United States,,Fighter 2
+19,1001066,Woodley,UFC on ESPN 9 Woodley vs Burns,2020-05-31,2020,Past,UFC on ESPN,United States,,Fighter 1
+20,1001066,Burns,UFC on ESPN 9 Woodley vs Burns,2020-05-31,2020,Past,UFC on ESPN,United States,,Fighter 2
+21,1001132,Nunes,UFC 250 Nunes vs Spencer,2020-06-07,2020,Past,UFC Numbered Event,United States,,Fighter 1
+22,1001132,Spencer,UFC 250 Nunes vs Spencer,2020-06-07,2020,Past,UFC Numbered Event,United States,,Fighter 2
+23,1001711,Eye,UFC Fight Night 172 Eye vs Calvillo,2020-06-14,2020,Past,UFC Fight Night,United States,,Fighter 1
+24,1001711,Calvillo,UFC Fight Night 172 Eye vs Calvillo,2020-06-14,2020,Past,UFC Fight Night,United States,,Fighter 2
+25,1002280,Smith,UFC Fight Night 171 Smith vs Teixeira,2020-05-14,2020,Past,UFC Fight Night,United States,,Fighter 1
